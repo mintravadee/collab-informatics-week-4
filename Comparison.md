@@ -34,6 +34,8 @@ ___
 
 In Week 3 you had to write `&amp;` for the ampersand in "Sepsis & dehydration". What does JSON need for the same text? Which characters must be escaped inside a JSON string?
 
+- JSON does not require `&amp;` for an ampersand. We can write "Sepsis &        dehydration" directly in a JSON string.
+
 ___
 
 ## 5. Each student explains one nested value
@@ -41,13 +43,14 @@ ___
 Write the full path from the top of `patients.json` to one nested value, and the value it returns. Example: `clinic.patients[0].contact.phone` returns `"555-0142"`. Each student picks a different value.
 
 | Student | Path | Value |
-| --- | --- | --- |
-| ___ | ___ | ___ |
-| ___ | ___ | ___ |
-| ___ | ___ | ___ |
+| 1 | clinic.patients[0].contact.phone | 555-0142 |
+| 1 | clinic.patients[0].contact.preferredLanguag | Thai |
+| 2 | clinic.patients[1].contact.phone | 555-0143 |
+| 2 | clinic.patients[1].contact.preferredLanguage | German |
 
 ## 6. Which format would you choose?
 
 In one or two sentences: when would your team pick JSON, and when would you still pick XML?
 
+- Our team choose JSON for web applications because it is lightweight, easy to read, and works well with JavaScript. However, we choose XML for document based data and systems that require XML.
 ___
