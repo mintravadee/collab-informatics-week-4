@@ -1,6 +1,6 @@
 # Week 4: XML vs JSON comparison
 
-Team members: ______________________ , ______________________ , ______________________
+Team members: mintravadee , phattarawadee , ______________________
 
 Open `patients.xml` (Week 3 format) and `patients.json` (this week) side by side. Both files describe the same two fictional patients. Replace each `___` with your answer, then commit with the message `Complete XML vs JSON comparison`.
 
@@ -8,23 +8,23 @@ Open `patients.xml` (Week 3 format) and `patients.json` (this week) side by side
 
 How does each format store a patient's `id` and `status`?
 
-- XML: ___
-- JSON: ___
+- XML: stores id and status as attributes inside the patient element.
+- JSON: stores id and status as key-value pairs inside the patient object.
 
 ## 2. Lists
 
 How does each format store Amina Noor's list of allergies?
 
-- XML: ___
-- JSON: ___
+- XML: uses an allergies element containing multiple allergy elements
+- JSON: uses an array of strings containing "penicillin" and "latex"
 
 ## 3. Size
 
 Copy the numbers from the **XML vs JSON size** panel on your live site.
 
-- patients.xml: ___ characters
-- patients.json: ___ characters
-- patients.json minified: ___ characters
+- patients.xml: _912__ characters
+- patients.json: _938__ characters
+- patients.json minified: _585__ characters
 
 Why is the indented JSON file larger than the minified version, and which one would a web API usually send?
 
